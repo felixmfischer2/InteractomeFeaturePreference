@@ -110,9 +110,6 @@ repository's Zenodo DOI, e.g.:]
 >
 > Code archived at Zenodo: DOI: [10.5281/zenodo.XXXXXXX]
 
-## License
-
-[Add a license — e.g. MIT — see LICENSE file]
 
 ## Contact
 
