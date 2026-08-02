@@ -3,7 +3,13 @@
 Code accompanying the manuscript:
 
 > **Shared physicochemical properties between RNA-binding proteins and those encoded by target mRNAs**
-> **Repository status: This repository currently contains the core IFP calculation underlying the initial submission. Additional analyses from the manuscript will be added here during revision. Each stage of development is archived as a separate versioned release (see badge/links below); the version corresponding to the initial submission is preserved and citable independent of later additions.**
+
+> **Repository status:** This repository currently contains the core IFP
+> calculation underlying the initial submission. Additional analyses from
+> the manuscript will be added here during revision. Each stage of
+> development is archived as a separate versioned release (see badge/links
+> below); the version corresponding to the initial submission is
+> preserved and citable independent of later additions.
 
 This repository contains the code used to compute the Interactome Feature
 Profile (IFP) for each mRNA in an eCLIP-derived mRNA–RBP interactome, as
@@ -36,7 +42,6 @@ Steps performed by `calculate_IFP.py`:
 | File | Description |
 |---|---|
 | `calculate_IFP.py` | Main analysis script (see docstring at the top of the file for full details) |
-| `build_MANE_dict_subset.py` | Helper script documenting how `eCLIP_RBP_MANE_sequences.pkl` was derived from the full MANE Select dataset (provided for provenance/reproducibility; not needed to run the main analysis) |
 | `README.md` | This file |
 | `requirements.txt` | Python package dependencies |
 
@@ -50,7 +55,7 @@ below for where to obtain/cite them).
 |---|---|---|
 | `eCLIP_interactome.pkl` | `dict {mRNA_id: [RBP_name, ...]}` | Binary eCLIP mRNA–RBP interaction data: for each mRNA, the list of RBPs bound to it (irrespective of binding site — 5' UTR / CDS / 3' UTR) |
 | `reference_scales.pkl` | `dict {scale_name: {amino_acid: value or None}}` | 602 amino-acid physicochemical scales used in the manuscript. `None` marks amino acids undefined for a given scale (e.g. Gly/Pro in some sidechain scales) |
-| `eCLIP_RBP_MANE_sequences.pkl` | `dict {protein_name: {'protein': amino_acid_sequence, ...}}` | Protein sequence annotations for the ~150 RBPs present in `eCLIP_interactome.pkl`. Sequences are sourced from MANE Select ([Morales et al., *Nature* 2022](https://doi.org/10.1038/s41586-022-04558-8)). This is a subset of the full MANE Select dataset (~20,000 protein-coding genes), restricted to only the RBPs used in this analysis to keep the repository lightweight — see `build_MANE_dict_subset.py` |
+| `eCLIP_RBP_MANE_sequences.pkl` | `dict {protein_name: {'protein': amino_acid_sequence, ...}}` | Protein sequence annotations for the ~150 RBPs present in `eCLIP_interactome.pkl`. Sequences are sourced from MANE Select ([Morales et al., *Nature* 2022](https://doi.org/10.1038/s41586-022-04558-8)); this file is restricted to only the RBPs used in this analysis (a subset of the full ~20,000-gene MANE Select dataset) to keep the repository lightweight |
 
 Set the paths to these files at the top of `calculate_IFP.py`:
 
@@ -100,19 +105,7 @@ See `requirements.txt`. Tested with Python 3.10+.
 a separate accession — and their DOI/accession number, matching the Data
 Availability Statement in the manuscript.]
 
-## Citation
-
-If you use this code, please cite:
-
-[Add full manuscript citation once available/published, plus this
-repository's Zenodo DOI, e.g.:]
-
-> [Author list]. Shared physicochemical properties between RNA-binding
-> proteins and those encoded by target mRNAs. *Cell* (year). DOI: [DOI]
->
-> Code archived at Zenodo: DOI: [10.5281/zenodo.XXXXXXX]
-
 
 ## Contact
 
-Felix Fischer (felix.fischer@univie.ac.at), University of Vienna
+Felix Fischer (felix.fischer@univie.ac.at) University of Vienna
