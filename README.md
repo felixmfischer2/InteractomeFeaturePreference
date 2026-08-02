@@ -116,4 +116,4 @@ repository's Zenodo DOI, e.g.:]
 
 ## Contact
 
-[Add corresponding author name and email]
+Felix Fischer (felix.fischer@univie.ac.at)
