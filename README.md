@@ -100,10 +100,8 @@ See `requirements.txt`. Tested with Python 3.10+.
 
 ## Data availability
 
-[Add details on where `eCLIP_interactome.pkl`, `reference_scales.pkl`, and
-`eCLIP_RBP_MANE_sequences.pkl` are archived — e.g. this same Zenodo record, or
-a separate accession — and their DOI/accession number, matching the Data
-Availability Statement in the manuscript.]
+Code and data (eCLIP_interactome.pkl, reference_scales.pkl, and eCLIP_RBP_MANE_sequences.pkl) accompanying this release are archived together on Zenodo:DOI: 10.5281/zenodo.21763765
+Later versions will be archived under new, versioned DOIs linked to this same Zenodo record.
 
 
 ## Contact
