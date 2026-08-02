@@ -44,8 +44,7 @@ Required input files (paths are set in the "Input files" section below)
     310-315 (2022). https://doi.org/10.1038/s41586-022-04558-8). This file is
     a subset of the full MANE Select dataset (~20,000 protein-coding genes),
     restricted to only the RBPs used in this analysis to keep the repository
-    lightweight; see build_MANE_dict_subset.py for how this subset was
-    generated.
+    lightweight
 
 Output
 ------
