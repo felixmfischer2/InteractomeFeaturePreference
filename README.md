@@ -3,6 +3,7 @@
 Code accompanying the manuscript:
 
 > **Shared physicochemical properties between RNA-binding proteins and those encoded by target mRNAs**
+> **Repository status: This repository currently contains the core IFP calculation underlying the initial submission. Additional analyses from the manuscript will be added here during revision. Each stage of development is archived as a separate versioned release (see badge/links below); the version corresponding to the initial submission is preserved and citable independent of later additions.**
 
 This repository contains the code used to compute the Interactome Feature
 Profile (IFP) for each mRNA in an eCLIP-derived mRNA–RBP interactome, as
